@@ -5,6 +5,17 @@
 
 export const projects = [
   {
+    id: "diamond-buxx-bot",
+    title: "Diamond BUXX Bot",
+    description:
+      "Bot de Discord para atendimento de tickets, geração de PIX (ZorinPay), cupons de influencers, venda de contas e gestão de cargos de clientes. Desenvolvido em Node.js com discord.js, servidor Express para webhook de pagamento e persistência local em JSON.",
+    tags: ["Node.js", "discord.js", "Express", "JavaScript", "Discord"],
+    year: 2026,
+    href: "https://github.com/AmandaAlecrim/diamond-buxx-bot",
+    external: true,
+    thumbnail: { ext: "png" },
+  },
+  {
     id: "portfolio-high-performance",
     title: "Portfólio · High Performance",
     description:
